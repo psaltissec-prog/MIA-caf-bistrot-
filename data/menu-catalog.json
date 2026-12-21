@@ -1,0 +1,3190 @@
+{
+  "schema_version": 1,
+  "catalog_version": "5c1403ba6c0f",
+  "currency": "EUR",
+  "source_filename": "MIA Menu - corrected.docx",
+  "source_sha256": "5c1403ba6c0ff305992a7822b456907dea844745104c9d83125ee3289d3a1ddf",
+  "source_type": "owner_corrected_menu",
+  "product_count": 123,
+  "price_option_count": 215,
+  "size_policy": "Prices in source order. Solo/Doppio for two-price rows; Petit/Medio/Grande for three-price rows. Volumes are not inferred for categories without explicit labels.",
+  "products": [
+    {
+      "id": "espresso",
+      "source_paragraph": 8,
+      "current_paragraph": 8,
+      "name": "Espresso",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 180,
+      "available": true,
+      "variants": [
+        {
+          "id": "solo",
+          "label": "Solo",
+          "price_cents": 180
+        },
+        {
+          "id": "doppio",
+          "label": "Doppio",
+          "price_cents": 220
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-009-espresso-con-panna",
+      "source_paragraph": 9,
+      "current_paragraph": 9,
+      "name": "Espresso Con Panna",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 210,
+      "available": true,
+      "variants": [
+        {
+          "id": "solo",
+          "label": "Solo",
+          "price_cents": 210
+        },
+        {
+          "id": "doppio",
+          "label": "Doppio",
+          "price_cents": 240
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-010-espresso-macchiato",
+      "source_paragraph": 10,
+      "current_paragraph": 10,
+      "name": "Espresso Macchiato",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 200,
+      "available": true,
+      "variants": [
+        {
+          "id": "solo",
+          "label": "Solo",
+          "price_cents": 200
+        },
+        {
+          "id": "doppio",
+          "label": "Doppio",
+          "price_cents": 230
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-011-greek-coffee",
+      "source_paragraph": 11,
+      "current_paragraph": 11,
+      "name": "Ελληνικός / Greek Coffee",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 200,
+      "available": true,
+      "variants": [
+        {
+          "id": "solo",
+          "label": "Solo",
+          "price_cents": 200
+        },
+        {
+          "id": "doppio",
+          "label": "Doppio",
+          "price_cents": 240
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "cappuccino",
+      "source_paragraph": 14,
+      "current_paragraph": 14,
+      "name": "Cappuccino",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 260,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 260
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 320
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 390
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-015-flat-white",
+      "source_paragraph": 15,
+      "current_paragraph": 15,
+      "name": "Flat White",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 270,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 270
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-016-latte",
+      "source_paragraph": 16,
+      "current_paragraph": 16,
+      "name": "Latte",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 270,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 270
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 330
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 400
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-017-brewed-coffee",
+      "source_paragraph": 17,
+      "current_paragraph": 17,
+      "name": "Brewed Coffee",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 260,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 260
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 310
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-018-americano",
+      "source_paragraph": 18,
+      "current_paragraph": 18,
+      "name": "Americano",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 260,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 260
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 310
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-019-mocha",
+      "source_paragraph": 19,
+      "current_paragraph": 19,
+      "name": "Mocha",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-020-white-mocha",
+      "source_paragraph": 20,
+      "current_paragraph": 20,
+      "name": "White Mocha",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-021-caramel-macchiato",
+      "source_paragraph": 21,
+      "current_paragraph": 21,
+      "name": "Caramel Macchiato",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-022-chai-latte-bio",
+      "source_paragraph": 22,
+      "current_paragraph": 22,
+      "name": "Chai Latte bio",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 350
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 400
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-023-matcha-latte-bio",
+      "source_paragraph": 23,
+      "current_paragraph": 23,
+      "name": "Matcha Latte bio",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 330,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 330
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 380
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 450
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-024-nescafe",
+      "source_paragraph": 24,
+      "current_paragraph": 24,
+      "name": "Nescafé",
+      "description": "",
+      "category": "Ζεστοί καφέδες",
+      "source_section": "Coffees / ΖΕΣΤΑ / HOT",
+      "price_cents": 260,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 260
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "freddo-espresso",
+      "source_paragraph": 26,
+      "current_paragraph": 26,
+      "name": "Freddo Espresso",
+      "description": "",
+      "category": "Κρύοι καφέδες",
+      "source_section": "Coffees / ΚΡΥΑ/ICED",
+      "price_cents": 250,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 250
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 310
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 370
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "freddo-cappuccino",
+      "source_paragraph": 27,
+      "current_paragraph": 27,
+      "name": "Freddo Cappuccino",
+      "description": "",
+      "category": "Κρύοι καφέδες",
+      "source_section": "Coffees / ΚΡΥΑ/ICED",
+      "price_cents": 260,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 260
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 320
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 390
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-028-iced-latte",
+      "source_paragraph": 28,
+      "current_paragraph": 28,
+      "name": "Iced Latte",
+      "description": "",
+      "category": "Κρύοι καφέδες",
+      "source_section": "Coffees / ΚΡΥΑ/ICED",
+      "price_cents": 270,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 270
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 330
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-029-americano",
+      "source_paragraph": 29,
+      "current_paragraph": 29,
+      "name": "Americano",
+      "description": "",
+      "category": "Κρύοι καφέδες",
+      "source_section": "Coffees / ΚΡΥΑ/ICED",
+      "price_cents": 260,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 260
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 310
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-030-frappe",
+      "source_paragraph": 30,
+      "current_paragraph": 30,
+      "name": "Frappé",
+      "description": "",
+      "category": "Κρύοι καφέδες",
+      "source_section": "Coffees / ΚΡΥΑ/ICED",
+      "price_cents": 260,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 260
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-031-iced-brewed-coffee",
+      "source_paragraph": 31,
+      "current_paragraph": 31,
+      "name": "Iced Brewed Coffee",
+      "description": "",
+      "category": "Κρύοι καφέδες",
+      "source_section": "Coffees / ΚΡΥΑ/ICED",
+      "price_cents": 260,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 260
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 310
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-039-green-tea",
+      "source_paragraph": 39,
+      "current_paragraph": 39,
+      "name": "Πράσινο / Green Tea",
+      "description": "Ευεξίας / Μέντα / Κλασσικό / Μπαχαρικά / Φρούτα του δάσους. Wellness / Mint / Classic / Spices / Forest Fruits",
+      "category": "Τσάι",
+      "source_section": "ΤΣΑΪ / TEA",
+      "price_cents": 260,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 260
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 300
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 340
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "flavor",
+          "label": "Γεύση τσαγιού",
+          "required": true,
+          "options": [
+            {
+              "id": "wellness",
+              "label": "Ευεξίας"
+            },
+            {
+              "id": "mint",
+              "label": "Μέντα"
+            },
+            {
+              "id": "classic",
+              "label": "Κλασσικό"
+            },
+            {
+              "id": "spices",
+              "label": "Μπαχαρικά"
+            },
+            {
+              "id": "forest-fruits",
+              "label": "Φρούτα του δάσους"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-041-red-tea",
+      "source_paragraph": 41,
+      "current_paragraph": 41,
+      "name": "Κόκκινο / Red Tea",
+      "description": "Κόκκινος κήπος / Άρωμα πόλης. Red Garden / City Aroma",
+      "category": "Τσάι",
+      "source_section": "ΤΣΑΪ / TEA",
+      "price_cents": 260,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 260
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 300
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 340
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "flavor",
+          "label": "Γεύση τσαγιού",
+          "required": true,
+          "options": [
+            {
+              "id": "red-garden",
+              "label": "Κόκκινος κήπος"
+            },
+            {
+              "id": "city-aroma",
+              "label": "Άρωμα πόλης"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-043-black-tea",
+      "source_paragraph": 43,
+      "current_paragraph": 43,
+      "name": "Μαύρο τσάι / Black Tea",
+      "description": "Ο κήπος της Εδέμ / Earl Grey / English breakfast. The Garden of Eden/ Earl Grey / English breakfast",
+      "category": "Τσάι",
+      "source_section": "ΤΣΑΪ / TEA",
+      "price_cents": 260,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 260
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 300
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 340
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "flavor",
+          "label": "Γεύση τσαγιού",
+          "required": true,
+          "options": [
+            {
+              "id": "garden-of-eden",
+              "label": "Ο κήπος της Εδέμ"
+            },
+            {
+              "id": "earl-grey",
+              "label": "Earl Grey"
+            },
+            {
+              "id": "english-breakfast",
+              "label": "English breakfast"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-045-organic-mountain-tea",
+      "source_paragraph": 45,
+      "current_paragraph": 45,
+      "name": "Τσάι του βουνού / Organic Mountain Tea",
+      "description": "",
+      "category": "Τσάι",
+      "source_section": "ΤΣΑΪ / TEA",
+      "price_cents": 270,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 270
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 330
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-046-bio-organic-spiced-tea",
+      "source_paragraph": 46,
+      "current_paragraph": 46,
+      "name": "Τσάι με μπαχαρικά bio / Organic Spiced Tea",
+      "description": "",
+      "category": "Τσάι",
+      "source_section": "ΤΣΑΪ / TEA",
+      "price_cents": 270,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 270
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 330
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-047-matcha-bio",
+      "source_paragraph": 47,
+      "current_paragraph": 47,
+      "name": "Matcha bio",
+      "description": "",
+      "category": "Τσάι",
+      "source_section": "ΤΣΑΪ / TEA",
+      "price_cents": 330,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 330
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 380
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 450
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-049-peach-iced-tea",
+      "source_paragraph": 49,
+      "current_paragraph": 49,
+      "name": "Ροδάκινο / Peach Iced Tea",
+      "description": "",
+      "category": "Κρύο τσάι με αγαύη",
+      "source_section": "ΚΡΥΟ ΤΣΑΪ ΜΕ ΑΓΑΥΗ/ ICED TEA WITH AGAVE",
+      "price_cents": 280,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 280
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 320
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-050-lemon-iced-tea",
+      "source_paragraph": 50,
+      "current_paragraph": 50,
+      "name": "Λεμόνι  / Lemon Iced Tea",
+      "description": "",
+      "category": "Κρύο τσάι με αγαύη",
+      "source_section": "ΚΡΥΟ ΤΣΑΪ ΜΕ ΑΓΑΥΗ/ ICED TEA WITH AGAVE",
+      "price_cents": 280,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 280
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 320
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-051-pomegranate-iced-tea",
+      "source_paragraph": 51,
+      "current_paragraph": 51,
+      "name": "Ρόδι / Pomegranate Iced Tea",
+      "description": "",
+      "category": "Κρύο τσάι με αγαύη",
+      "source_section": "ΚΡΥΟ ΤΣΑΪ ΜΕ ΑΓΑΥΗ/ ICED TEA WITH AGAVE",
+      "price_cents": 280,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 280
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 320
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-053-classic",
+      "source_paragraph": 53,
+      "current_paragraph": 53,
+      "name": "Κλασική/Classic",
+      "description": "",
+      "category": "Σοκολάτες & κακάο",
+      "source_section": "ΣΟΚΟΛΑΤΑ ΖΕΣΤΗ - ΚΡΥΑ / HOT - COLD CHOCOLATE",
+      "price_cents": 280,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 280
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 330
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "temperature",
+          "label": "Θερμοκρασία",
+          "required": true,
+          "options": [
+            {
+              "id": "hot",
+              "label": "Ζεστή"
+            },
+            {
+              "id": "cold",
+              "label": "Κρύα"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-054-white-choco",
+      "source_paragraph": 54,
+      "current_paragraph": 54,
+      "name": "White Choco",
+      "description": "",
+      "category": "Σοκολάτες & κακάο",
+      "source_section": "ΣΟΚΟΛΑΤΑ ΖΕΣΤΗ - ΚΡΥΑ / HOT - COLD CHOCOLATE",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "temperature",
+          "label": "Θερμοκρασία",
+          "required": true,
+          "options": [
+            {
+              "id": "hot",
+              "label": "Ζεστή"
+            },
+            {
+              "id": "cold",
+              "label": "Κρύα"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-055-dark-choco-ginger-chill-and-cinnamon-flavor",
+      "source_paragraph": 55,
+      "current_paragraph": 55,
+      "name": "Dark Choco ginger chill and cinnamon flavor",
+      "description": "",
+      "category": "Σοκολάτες & κακάο",
+      "source_section": "ΣΟΚΟΛΑΤΑ ΖΕΣΤΗ - ΚΡΥΑ / HOT - COLD CHOCOLATE",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "temperature",
+          "label": "Θερμοκρασία",
+          "required": true,
+          "options": [
+            {
+              "id": "hot",
+              "label": "Ζεστή"
+            },
+            {
+              "id": "cold",
+              "label": "Κρύα"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-056-bueno",
+      "source_paragraph": 56,
+      "current_paragraph": 56,
+      "name": "Bueno",
+      "description": "",
+      "category": "Σοκολάτες & κακάο",
+      "source_section": "ΣΟΚΟΛΑΤΑ ΖΕΣΤΗ - ΚΡΥΑ / HOT - COLD CHOCOLATE",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "temperature",
+          "label": "Θερμοκρασία",
+          "required": true,
+          "options": [
+            {
+              "id": "hot",
+              "label": "Ζεστή"
+            },
+            {
+              "id": "cold",
+              "label": "Κρύα"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-057-salted-caramel-peanut-butter",
+      "source_paragraph": 57,
+      "current_paragraph": 57,
+      "name": "Salted Caramel peanut butter",
+      "description": "",
+      "category": "Σοκολάτες & κακάο",
+      "source_section": "ΣΟΚΟΛΑΤΑ ΖΕΣΤΗ - ΚΡΥΑ / HOT - COLD CHOCOLATE",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "temperature",
+          "label": "Θερμοκρασία",
+          "required": true,
+          "options": [
+            {
+              "id": "hot",
+              "label": "Ζεστή"
+            },
+            {
+              "id": "cold",
+              "label": "Κρύα"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-058-bitter-choco",
+      "source_paragraph": 58,
+      "current_paragraph": 58,
+      "name": "Bitter Choco",
+      "description": "",
+      "category": "Σοκολάτες & κακάο",
+      "source_section": "ΣΟΚΟΛΑΤΑ ΖΕΣΤΗ - ΚΡΥΑ / HOT - COLD CHOCOLATE",
+      "price_cents": 320,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 320
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 380
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 440
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "temperature",
+          "label": "Θερμοκρασία",
+          "required": true,
+          "options": [
+            {
+              "id": "hot",
+              "label": "Ζεστή"
+            },
+            {
+              "id": "cold",
+              "label": "Κρύα"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-059-sugar-free",
+      "source_paragraph": 59,
+      "current_paragraph": 59,
+      "name": "Sugar Free",
+      "description": "",
+      "category": "Σοκολάτες & κακάο",
+      "source_section": "ΣΟΚΟΛΑΤΑ ΖΕΣΤΗ - ΚΡΥΑ / HOT - COLD CHOCOLATE",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "temperature",
+          "label": "Θερμοκρασία",
+          "required": true,
+          "options": [
+            {
+              "id": "hot",
+              "label": "Ζεστή"
+            },
+            {
+              "id": "cold",
+              "label": "Κρύα"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-060-cocoa",
+      "source_paragraph": 60,
+      "current_paragraph": 60,
+      "name": "Κακάο/ Cocoa",
+      "description": "",
+      "category": "Σοκολάτες & κακάο",
+      "source_section": "ΣΟΚΟΛΑΤΑ ΖΕΣΤΗ - ΚΡΥΑ / HOT - COLD CHOCOLATE",
+      "price_cents": 280,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 280
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 330
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "temperature",
+          "label": "Θερμοκρασία",
+          "required": true,
+          "options": [
+            {
+              "id": "hot",
+              "label": "Ζεστή"
+            },
+            {
+              "id": "cold",
+              "label": "Κρύα"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-062-coffee",
+      "source_paragraph": 62,
+      "current_paragraph": 62,
+      "name": "Coffee",
+      "description": "Espresso, milk powder",
+      "category": "Miaccino",
+      "source_section": "MIACCINO ICE BLENDED",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-064-mocha",
+      "source_paragraph": 64,
+      "current_paragraph": 64,
+      "name": "Mocha",
+      "description": "Espresso, milk powder, chocolate",
+      "category": "Miaccino",
+      "source_section": "MIACCINO ICE BLENDED",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-066-caramel-toffee",
+      "source_paragraph": 66,
+      "current_paragraph": 66,
+      "name": "Caramel Toffee",
+      "description": "Espresso, milk powder, toffee",
+      "category": "Miaccino",
+      "source_section": "MIACCINO ICE BLENDED",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-069-biscottino",
+      "source_paragraph": 69,
+      "current_paragraph": 69,
+      "name": "Biscottino",
+      "description": "",
+      "category": "Milkshakes",
+      "source_section": "MILKSHAKE THICK & CREAMY",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 350
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 400
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-070-chocolate",
+      "source_paragraph": 70,
+      "current_paragraph": 70,
+      "name": "Chocolate",
+      "description": "",
+      "category": "Milkshakes",
+      "source_section": "MILKSHAKE THICK & CREAMY",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 350
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 400
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-071-caramel",
+      "source_paragraph": 71,
+      "current_paragraph": 71,
+      "name": "Caramel",
+      "description": "",
+      "category": "Milkshakes",
+      "source_section": "MILKSHAKE THICK & CREAMY",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 350
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 400
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-072-strawberry",
+      "source_paragraph": 72,
+      "current_paragraph": 72,
+      "name": "Strawberry",
+      "description": "",
+      "category": "Milkshakes",
+      "source_section": "MILKSHAKE THICK & CREAMY",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 300
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 350
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 400
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-074-mia-s-watermelon-strawberry-mango-passion-protein",
+      "source_paragraph": 74,
+      "current_paragraph": 74,
+      "name": "MIA'S / Watermelon / Strawberry / Mango Passion / Protein",
+      "description": "",
+      "category": "Smoothies",
+      "source_section": "SMOOTHIE FRESHLY BLENDED",
+      "price_cents": 310,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 310
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 410
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "flavor",
+          "label": "Γεύση smoothie",
+          "required": true,
+          "options": [
+            {
+              "id": "mia",
+              "label": "MIA'S"
+            },
+            {
+              "id": "watermelon",
+              "label": "Watermelon"
+            },
+            {
+              "id": "strawberry",
+              "label": "Strawberry"
+            },
+            {
+              "id": "mango-passion",
+              "label": "Mango Passion"
+            },
+            {
+              "id": "protein",
+              "label": "Protein"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-076-strawberry-watermelon-passion",
+      "source_paragraph": 76,
+      "current_paragraph": 76,
+      "name": "Strawberry/Watermelon/Passion",
+      "description": "",
+      "category": "Γρανίτες",
+      "source_section": "ΓΡΑΝΙΤΑ / GRANITA REFRESHING & ICE COLD",
+      "price_cents": 290,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 290
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 330
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "flavor",
+          "label": "Γεύση γρανίτας",
+          "required": true,
+          "options": [
+            {
+              "id": "strawberry",
+              "label": "Strawberry"
+            },
+            {
+              "id": "watermelon",
+              "label": "Watermelon"
+            },
+            {
+              "id": "passion",
+              "label": "Passion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-078-homemade-lemonade",
+      "source_paragraph": 78,
+      "current_paragraph": 78,
+      "name": "Σπιτική Λεμονάδα / Homemade Lemonade",
+      "description": "",
+      "category": "Φρέσκοι χυμοί",
+      "source_section": "ΧΥΜΟΙ / JUICES 100% FRESH",
+      "price_cents": 270,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 270
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 320
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 370
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-079-homemade-sour-cherry-juice",
+      "source_paragraph": 79,
+      "current_paragraph": 79,
+      "name": "Σπιτική Βυσσινάδα / Homemade Sour Cherry Juice",
+      "description": "",
+      "category": "Φρέσκοι χυμοί",
+      "source_section": "ΧΥΜΟΙ / JUICES 100% FRESH",
+      "price_cents": 270,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 270
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 320
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 370
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "orange-juice",
+      "source_paragraph": 80,
+      "current_paragraph": 80,
+      "name": "Φυσικός χυμός πορτοκάλι / Fresh Orange Juice",
+      "description": "",
+      "category": "Φρέσκοι χυμοί",
+      "source_section": "ΧΥΜΟΙ / JUICES 100% FRESH",
+      "price_cents": 290,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 290
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 340
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 380
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-081-mixed-fresh-juice",
+      "source_paragraph": 81,
+      "current_paragraph": 81,
+      "name": "Ανάμεικτος χυμός/ Mixed Fresh Juice",
+      "description": "",
+      "category": "Φρέσκοι χυμοί",
+      "source_section": "ΧΥΜΟΙ / JUICES 100% FRESH",
+      "price_cents": 310,
+      "available": true,
+      "variants": [
+        {
+          "id": "petit",
+          "label": "Petit",
+          "price_cents": 310
+        },
+        {
+          "id": "medio",
+          "label": "Medio",
+          "price_cents": 360
+        },
+        {
+          "id": "grande",
+          "label": "Grande",
+          "price_cents": 400
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-083-coca-cola-zero",
+      "source_paragraph": 83,
+      "current_paragraph": 83,
+      "name": "Coca-Cola / Zero / Πορτοκαλάδα / Λεμονάδα / Σόδα",
+      "description": "",
+      "category": "Αναψυκτικά & energy drinks",
+      "source_section": "ΑΝΑΨΥΚΤΙΚΑ & ENERGY DRINKS",
+      "price_cents": 250,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 250
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "flavor",
+          "label": "Αναψυκτικό",
+          "required": true,
+          "options": [
+            {
+              "id": "coca-cola",
+              "label": "Coca-Cola"
+            },
+            {
+              "id": "coca-cola-zero",
+              "label": "Coca-Cola Zero"
+            },
+            {
+              "id": "orange",
+              "label": "Πορτοκαλάδα"
+            },
+            {
+              "id": "lemon",
+              "label": "Λεμονάδα"
+            },
+            {
+              "id": "soda",
+              "label": "Σόδα"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-084-motion",
+      "source_paragraph": 84,
+      "current_paragraph": 84,
+      "name": "Χυμός πορτοκάλι / Motion",
+      "description": "",
+      "category": "Αναψυκτικά & energy drinks",
+      "source_section": "ΑΝΑΨΥΚΤΙΚΑ & ENERGY DRINKS",
+      "price_cents": 280,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 280
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "flavor",
+          "label": "Χυμός",
+          "required": true,
+          "options": [
+            {
+              "id": "orange",
+              "label": "Πορτοκάλι"
+            },
+            {
+              "id": "motion",
+              "label": "Motion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-085-red-bull-0-25lt-monster-0-5lt",
+      "source_paragraph": 85,
+      "current_paragraph": 85,
+      "name": "Red Bull 0,25lt / Monster 0,5lt",
+      "description": "",
+      "category": "Αναψυκτικά & energy drinks",
+      "source_section": "ΑΝΑΨΥΚΤΙΚΑ & ENERGY DRINKS",
+      "price_cents": 300,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 300
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "flavor",
+          "label": "Energy drink",
+          "required": true,
+          "options": [
+            {
+              "id": "red-bull",
+              "label": "Red Bull 0,25 lt"
+            },
+            {
+              "id": "monster",
+              "label": "Monster 0,5 lt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-088-croque-madame",
+      "source_paragraph": 88,
+      "current_paragraph": 88,
+      "name": "Croque Madame",
+      "description": "Κλασικό Croque Madame με 2 φέτες ψωμί brioche, γαλοπούλα,edam, παρμεζάνα, mozzarella & μπεσαμέλ. Ολοκληρώνεται με τηγανητό αυγό από πάνω και συνοδεύεται από ανάμεικτη σαλάτα. / Classic Croque Madame made with two slices of brioche bread, turkey, Edam, Parmesan, mozzarella and béchamel sauce. Topped with a fried egg and served with a mixed salad.",
+      "category": "Brunch",
+      "source_section": "BRUNCH",
+      "price_cents": 900,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 900
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-090-scrambled-eggs",
+      "source_paragraph": 90,
+      "current_paragraph": 90,
+      "name": "Scrambled Eggs",
+      "description": "Αφράτα, κρεμώδη αυγά scrambled & λιωμένο cheddar μέσα σε ένα ζεστό, μαλακό ψωμάκι brioche. Σερβίρεται με μια πλούσια, δροσερή πράσινη σαλάτα με vinaigrette εσπεριδοειδών, προσφέροντας την τέλεια ισορροπία γεύσης & φρεσκάδας για το brunch σας./ Fluffy, creamy scrambled eggs and melted cheddar cheese in a warm, soft brioche bun. Served with a fresh, vibrant green salad tossed in a citrus vinaigrette, offering the perfect balance of flavor and freshness for your brunch.",
+      "category": "Brunch",
+      "source_section": "BRUNCH",
+      "price_cents": 980,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 980
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-092-fried-eggs-with-potatoes",
+      "source_paragraph": 92,
+      "current_paragraph": 92,
+      "name": "Αυγά μάτια με πατάτες / Fried Eggs with Potatoes",
+      "description": "Τηγανητά αυγά με ρευστό κρόκο, συνοδευόμενα από κλασικές πατάτες τηγανητές και φρυγανισμένο ψωμί. / Fried eggs with runny yolks, served with classic French fries and toasted bread.",
+      "category": "Brunch",
+      "source_section": "BRUNCH",
+      "price_cents": 850,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 850
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-094-pancake-chicken-pancake",
+      "source_paragraph": 94,
+      "current_paragraph": 94,
+      "name": "Pancake Κοτόπουλο / Chicken Pancake",
+      "description": "Τρία pancake με κοτόπουλο στήθος, κρέμα παρμεζάνας, sweet chili & σχοινόπρασο. / Three pancakes topped with chicken breast, Parmesan cream, sweet chili sauce and chives.",
+      "category": "Brunch",
+      "source_section": "BRUNCH",
+      "price_cents": 980,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 980
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-096-pancake-cheddar-bacon",
+      "source_paragraph": 96,
+      "current_paragraph": 96,
+      "name": "Pancake Cheddar-Bacon",
+      "description": "Τρία αφράτα, χειροποίητα pancakes με τραγανό μπέικον και κρεμώδη sauce λιωμένου cheddar, σερβιρισμένα με σιρόπι σφενδάμου για την τέλεια γλυκόαλμυρη ισορροπία. / Three fluffy, homemade pancakes topped with crispy bacon and creamy melted cheddar sauce, served with maple syrup for the perfect sweet and savory balance.",
+      "category": "Brunch",
+      "source_section": "BRUNCH",
+      "price_cents": 850,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 850
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-098-waffle-chicken-waffle",
+      "source_paragraph": 98,
+      "current_paragraph": 98,
+      "name": "Waffle Κοτόπουλο / Chicken Waffle",
+      "description": "Αφράτη βάφλα με κοτόπουλο, λαχταριστό, λιωμένο τσένταρ, τραγανό μπέικον και αυγό μάτι με βελούδινο μελάτο κρόκο που απογειώνει κάθε μπουκιά. Ολοκληρώνεται με φρεσκοτριμμένο πιπέρι για έξτρα άρωμα και ένταση στη γεύση. / Fluffy waffle topped with chicken, luscious melted cheddar, crispy bacon and a sunny-side-up egg with a velvety, runny yolk that takes every bite to the next level. Finished with freshly ground black pepper for an extra burst of aroma and flavor.",
+      "category": "Brunch",
+      "source_section": "BRUNCH",
+      "price_cents": 850,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 850
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-102-special-omelette",
+      "source_paragraph": 102,
+      "current_paragraph": 102,
+      "name": "Ομελέτα Σπέσιαλ / Special Omelette",
+      "description": "Ομελέτα με φρέσκα αυγά, λιωμένη mozzarella & τραγανό μπέικον, με μανιτάρια & πιπεριές. Συνοδεύεται από πατάτες τηγανητές. / Omelette with melted mozzarella, crispy bacon, mushrooms and peppers, served with French fries.",
+      "category": "Brunch",
+      "source_section": "BRUNCH",
+      "price_cents": 850,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 850
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-104-classic-omelette",
+      "source_paragraph": 104,
+      "current_paragraph": 104,
+      "name": "Ομελέτα Κλασική / Classic Omelette",
+      "description": "Κλασική ομελέτα με φρέσκα αυγά & λιωμένη gouda, Απλή & ιδανική επιλογή για κάθε ώρα. / Classic egg omelette with melted Gouda cheese. Simple, delicious and perfect for any time of day.",
+      "category": "Brunch",
+      "source_section": "BRUNCH",
+      "price_cents": 750,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 750
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-106-protein-omelette",
+      "source_paragraph": 106,
+      "current_paragraph": 106,
+      "name": "Ομελέτα Πρωτεϊνική / Protein Omelette",
+      "description": "Ελαφριά protein ομελέτα με φρέσκα ασπράδια αυγού, καπνιστή γαλοπούλα & τυρί κρέμα. Συνοδεύεται από ανάμεικτη σαλάτα. / Light protein omelette made with fresh egg whites, smoked turkey and cream cheese, served with a mixed salad.",
+      "category": "Brunch",
+      "source_section": "BRUNCH",
+      "price_cents": 850,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 850
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-110-energy-bowl",
+      "source_paragraph": 110,
+      "current_paragraph": 110,
+      "name": "Energy Bowl",
+      "description": "Κρεμώδες μπολ γιαουρτιού με φυστικοβούτυρο, ώριμη μπανάνα & φυσικό μέλι, ολοκληρωμένο με χειροποίητη granola για τραγανή υφή. Ισορροπημένο & χορταστικό. / Creamy yogurt bowl with peanut butter, ripe banana, natural honey, and homemade granola for a satisfying crunch. Balanced, delicious and filling.",
+      "category": "Γιαούρτια",
+      "source_section": "YOGURTS",
+      "price_cents": 470,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 470
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-112-yoghurt-bowl-yogurt-bowl-with-dates-walnuts-honey",
+      "source_paragraph": 112,
+      "current_paragraph": 112,
+      "name": "Yoghurt bowl με χουρμάδες, καρύδια & μέλι / Yogurt Bowl with Dates, Walnuts & Honey",
+      "description": "Κρεμώδες γιαούρτι με γλυκούς χουρμάδες, τραγανό καρύδι & φυσικό μέλι. Ένα ισορροπημένο & θρεπτικό μπολ. Creamy yogurt with sweet dates, crunchy walnuts, and natural honey. A balanced and nutritious bowl.",
+      "category": "Γιαούρτια",
+      "source_section": "YOGURTS",
+      "price_cents": 440,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 440
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-114-mixed-berries",
+      "source_paragraph": 114,
+      "current_paragraph": 114,
+      "name": "Φρούτα του δάσους / Mixed Berries",
+      "description": "Κρεμώδες μπολ γιαουρτιού με βατόμουρα, αρωματικό ινδοκάρυδο & σιρόπι αγαύης, ολοκληρωμένο με χειροποίητη granola για τραγανή υφή. Δροσερό & ισορροπημένο. / Creamy yogurt bowl with blueberries, aromatic coconut, and agave syrup, topped with homemade granola for a satisfying crunch. Refreshing and balanced.",
+      "category": "Γιαούρτια",
+      "source_section": "YOGURTS",
+      "price_cents": 440,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 440
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-118-caesar-s",
+      "source_paragraph": 118,
+      "current_paragraph": 118,
+      "name": "Caesar's",
+      "description": "Σαλάτα με iceberg, κοτόπουλο στήθος, μπέικον, καλαμπόκι, παρμεζάνα & χειροποίητη Caesar`s sauce. / Iceberg lettuce salad with chicken breast, crispy bacon, sweet corn, Parmesan and homemade Caesar sauce.",
+      "category": "Σαλάτες",
+      "source_section": "SALADS",
+      "price_cents": 750,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 750
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-122-chicken-bowl",
+      "source_paragraph": 122,
+      "current_paragraph": 120,
+      "name": "Chicken Bowl",
+      "description": "Σαλάτα με φιλέτο κοτόπουλο, μαύρο ρύζι, μανιτάρια portobello, λιναρόσπορο, κολοκύθι σωτέ & σως γιαουρτιού. / Salad with chicken fillet, black rice, portobello mushrooms, flaxseeds, sautéed zucchini and yogurt dressing.",
+      "category": "Σαλάτες",
+      "source_section": "SALADS",
+      "price_cents": 750,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 750
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-124-protein-pasta-avocado",
+      "source_paragraph": 124,
+      "current_paragraph": 122,
+      "name": "Protein Pasta Avocado",
+      "description": "Ζυμαρικά ολικής άλεσης με κινόα, cottage cheese, κοτόπουλο, πολύχρωμες πιπεριές, φρέσκο αγγούρι και δροσερή σάλτσα αβοκάντο. / Whole-wheat quinoa pasta with cottage cheese, chicken, colorful peppers, fresh cucumber and a creamy avocado sauce.",
+      "category": "Σαλάτες",
+      "source_section": "SALADS",
+      "price_cents": 780,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 780
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-126-creamy-coleslaw",
+      "source_paragraph": 126,
+      "current_paragraph": 124,
+      "name": "Creamy coleslaw",
+      "description": "Κρεμώδης λαχανοσαλάτα με λευκό και κόκκινο λάχανο, καρότο, απολαυστική σος και αγγουράκι τουρσί. / Creamy coleslaw with white cabbage, red cabbage, carrots, a delicious creamy dressing, and pickles.",
+      "category": "Σαλάτες",
+      "source_section": "SALADS",
+      "price_cents": 550,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 550
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-130-kalampokokota-baguette",
+      "source_paragraph": 130,
+      "current_paragraph": 128,
+      "name": "Kalampokokota Baguette",
+      "description": "Μπαγκέτα καλαμποκιού, ψητό κοτόπουλο σχάρας, coleslaw, κόκκινη πιπεριά, πίκλες, βραστά αυγά. / Corn baguette with grilled chicken, coleslaw, red pepper, pickles and boiled eggs.",
+      "category": "Sandwiches",
+      "source_section": "SANDWICHES",
+      "price_cents": 480,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 480
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-132-pinsetta-caprese",
+      "source_paragraph": 132,
+      "current_paragraph": 130,
+      "name": "Pinsetta Caprese",
+      "description": "Τραγανή pinsetta με σαλάμι & λιωμένη mozzarella, ντομάτα & φρέσκια ρόκα. Ολοκληρώνεται με οξύμελο & αρωματικό pesto βασιλικού. / Crispy pinsetta topped with salami, melted mozzarella, tomato and fresh rocket, finished with a sweet-and-sour honey-vinegar glaze and aromatic basil pesto.",
+      "category": "Sandwiches",
+      "source_section": "SANDWICHES",
+      "price_cents": 470,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 470
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-134-pinsetta-chicky-chicky",
+      "source_paragraph": 134,
+      "current_paragraph": 132,
+      "name": "Pinsetta Chicky-Chicky",
+      "description": "Τραγανή pinsetta με χειροποίητες κοτομπουκιές, ντομάτα, iceberg, παρμεζάνα & χειρποίητη Caesar`s sauce. / Crispy pinsetta with homemade chicken nuggets, tomato, iceberg lettuce, Parmesan and homemade Caesar sauce.",
+      "category": "Sandwiches",
+      "source_section": "SANDWICHES",
+      "price_cents": 540,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 540
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-136-pinsetta-portobello",
+      "source_paragraph": 136,
+      "current_paragraph": 134,
+      "name": "Pinsetta Portobello",
+      "description": "Τραγανή pinsetta με χούμους λεμονιού ως βάση, φρέσκια ρόκα & γλυκιά πιπεριά Φλωρίνης. Συνοδεύεται από portobello & αρωματικό βασιλικό, δημιουργώντας έναν ισορροπημένο συνδυασμό με δροσερή οξύτητα, γήινη & μεσογειακή επίγευση. / Crispy pinsetta with lemon hummus, fresh rocket, sweet Florina pepper, portobello mushrooms and aromatic basil for a fresh, earthy Mediterranean flavor.",
+      "category": "Sandwiches",
+      "source_section": "SANDWICHES",
+      "price_cents": 470,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 470
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-138-traditional-baguette",
+      "source_paragraph": 138,
+      "current_paragraph": 136,
+      "name": "Παραδοσιακή μπαγκέτα / Traditional Baguette",
+      "description": "Πολύσπορη μπαγκέτα με πάστα ελιάς & θρυμματισμένη φέτα, ισορροπημένη με ντομάτα & αγγούρι. Μεσογειακή, αρωματική & φρέσκια, με τραγανή υφή. / Multigrain baguette with olive paste, crumbled feta, tomato, and cucumber. Fresh, aromatic and Mediterranean with a satisfying crunch.",
+      "category": "Sandwiches",
+      "source_section": "SANDWICHES",
+      "price_cents": 450,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 450
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-140-protein-baguette",
+      "source_paragraph": 140,
+      "current_paragraph": 138,
+      "name": "Πρωτεϊνική μπαγκέτα / Protein Baguette",
+      "description": "Πολύσπορη μπαγκέτα με λεπτοκομμένη γαλοπούλα & ασπράδι αυγού, κρεμώδες κατίκι Δομοκού. Συμπληρώνεται με φρέσκια λόλα για τραγανή υφή. / Multigrain baguette with thinly sliced turkey, egg white, creamy katiki Domokou cheese and fresh lollo lettuce for a crisp finish.",
+      "category": "Sandwiches",
+      "source_section": "SANDWICHES",
+      "price_cents": 450,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 450
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-142-tortilla-chicken-tortilla",
+      "source_paragraph": 142,
+      "current_paragraph": 140,
+      "name": "Tortilla με κοτόπουλο / Chicken Tortilla",
+      "description": "Tortilla με Gouda,φιλέτο κοτόπουλο, iceberg & Caesar`s sauce. / Tortilla wrap with Gouda cheese, chicken fillet, iceberg lettuce and handmade Caesar΄s sauce.",
+      "category": "Sandwiches",
+      "source_section": "SANDWICHES",
+      "price_cents": 450,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 450
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-144-tortilla-turkey-tortilla",
+      "source_paragraph": 144,
+      "current_paragraph": 142,
+      "name": "Tortilla με γαλοπούλα / Turkey Tortilla",
+      "description": "Τορτίγια ολικής άλεσης γεμιστή με τρυφερή γαλοπούλα, λιωμένο τυρί, δροσερή και κρεμώδη coleslaw, και απολαυστική σος γιαουρτιού με μουστάρδα που χαρίζει την τέλεια ισορροπία γεύσης και φρεσκάδας. / Whole-wheat tortilla filled with tender turkey, melted cheese, fresh and creamy coleslaw, and a delicious yogurt-mustard sauce that creates the perfect balance of flavor and freshness.",
+      "category": "Sandwiches",
+      "source_section": "SANDWICHES",
+      "price_cents": 430,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 430
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-146-sandwich-fit-avocado",
+      "source_paragraph": 146,
+      "current_paragraph": 144,
+      "name": "Sandwich Fit κουλούρι avocado",
+      "description": "Πολύσπορο κουλούρι γεμιστό με κρεμώδες guacamole, γαλοπούλα, βραστά αυγά και φρέσκια ντομάτα, σε έναν απολαυστικό συνδυασμό γεύσης και θρεπτικής αξίας. / Multigrain sesame bread ring filled with creamy guacamole, turkey, boiled eggs, and fresh tomato, offering a delicious and nutritious combination of flavors.",
+      "category": "Sandwiches",
+      "source_section": "SANDWICHES",
+      "price_cents": 460,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 460
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-148-sandwich-golden-breakfast",
+      "source_paragraph": 148,
+      "current_paragraph": 146,
+      "name": "Sandwich Golden breakfast",
+      "description": "Κουλούρι με παπαρουνόσπορο, γεμιστό με αφράτη ομελέτα, τραγανό μπέικον, φρέσκια ντομάτα, iceberg και απολαυστική σος μουστάρδας. / Poppy seed bread ring filled with fluffy omelette, crispy bacon, fresh tomato, iceberg lettuce, and a delicious mustard sauce.",
+      "category": "Sandwiches",
+      "source_section": "SANDWICHES",
+      "price_cents": 460,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 460
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-155-club-turkey-club-sandwich",
+      "source_paragraph": 155,
+      "current_paragraph": 153,
+      "name": "Club γαλοπούλα / Turkey Club Sandwich",
+      "description": "Αφράτη Focaccia με edam, γαλοπούλα & τραγανό μπέικον, δεμένο με κρεμώδη μαγιονέζα  & ολοκληρωμένο με ζουμερή ντομάτα & φρέσκο μαρούλι. Χορταστικό &  γεμάτο γεύση. Συνοδεύεται από πατάτες τηγανητές. / Fluffy focaccia with Edam cheese, turkey, crispy bacon, creamy mayonnaise, juicy tomato, and fresh lettuce. Served with French fries.",
+      "category": "Club sandwiches & τοστ",
+      "source_section": "CLUB SANDWICHES",
+      "price_cents": 850,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 850
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-158-club-chicken-club-sandwich",
+      "source_paragraph": 158,
+      "current_paragraph": 156,
+      "name": "Club κοτόπουλο / Chicken Club Sandwich",
+      "description": "Αφράτη Focaccia με edam, ζουμερό φιλέτο κοτόπουλο & τραγανό μπέικον, δεμένη με κρεμώδη μαγιονέζα. Συμπληρώνεται με ζουμερή ντομάτα & φρέσκο μαρούλι, για έναν χορταστικό συνδυασμό με πλούσια γεύση  & ισορροπημένη φρεσκάδα σε κάθε μπουκιά. Συνοδεύεται από πατάτες τηγανητές. / Fluffy focaccia with Edam cheese, juicy chicken fillet, crispy bacon, creamy mayonnaise, tomato, and fresh lettuce. Served with French fries for a satisfying and flavorful meal.",
+      "category": "Club sandwiches & τοστ",
+      "source_section": "CLUB SANDWICHES",
+      "price_cents": 950,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 950
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "toast",
+      "source_paragraph": 160,
+      "current_paragraph": 158,
+      "name": "Τοστ ζαμπόν / γαλοπούλα, τυρί / Ham / Turkey & Cheese Toast",
+      "description": "",
+      "category": "Club sandwiches & τοστ",
+      "source_section": "CLUB SANDWICHES",
+      "price_cents": 330,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 330
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "filling",
+          "label": "Γέμιση τοστ",
+          "required": true,
+          "options": [
+            {
+              "id": "ham",
+              "label": "Ζαμπόν & τυρί"
+            },
+            {
+              "id": "turkey",
+              "label": "Γαλοπούλα & τυρί"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-163-the-bacon-king",
+      "source_paragraph": 163,
+      "current_paragraph": 161,
+      "name": "The Bacon King",
+      "description": "Αφράτο ψωμάκι brioche με χειροποίητο μπιφτέκι από 100% μοσχαρίσιο κιμά, Parmigiana & τραγανό μπέικον. Συμπληρώνεται με φρέσκια ντομάτα, δροσερό iceberg, χειροποίητη sauce μουστάρδας. Συνοδεύεται από πατάτες τηγανητές για μία χορταστική εμπειρία. / Fluffy brioche bun with a homemade 100% beef patty, Parmigiana, crispy bacon, fresh tomato, iceberg lettuce, and homemade mustard sauce. Served with French fries for a satisfying burger experience.",
+      "category": "Burgers",
+      "source_section": "BURGERS",
+      "price_cents": 1250,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 1250
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-165-cheeseburger",
+      "source_paragraph": 165,
+      "current_paragraph": 163,
+      "name": "Cheeseburger",
+      "description": "Aφράτο brioche με μπιφτέκι από 100% μοσχαρίσιο κιμά, λιωμένο cheddar & τραγανό μπέικον, φρέσκια ντομάτα & iceberg. Χορταστικό & με γεμάτη γεύση. Συνοδεύεται από πατάτες τηγανητές για μία χορταστική εμπειρία. /  Fluffy brioche bun with a 100% beef patty, melted cheddar, crispy bacon, fresh tomato, and iceberg lettuce. Served with French fries for a satisfying, flavor-packed meal.",
+      "category": "Burgers",
+      "source_section": "BURGERS",
+      "price_cents": 1250,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 1250
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-167-chicken-burger",
+      "source_paragraph": 167,
+      "current_paragraph": 165,
+      "name": "Chicken Burger",
+      "description": "Αφράτο brioche με τραγανό φιλέτο κοτόπουλο, λιωμένο καπνιστό τυρί, συνδυασμένο με πίκλες αγγουριού για έξτρα τραγανή υφή. Συνοδεύεται από πατάτες τηγανητές για μία χορταστική εμπειρία. / Fluffy brioche bun with crispy chicken fillet, melted smoked cheese, and crunchy pickles. Served with French fries for a satisfying meal.",
+      "category": "Burgers",
+      "source_section": "BURGERS",
+      "price_cents": 1250,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 1250
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-171-juicy-chicken-fillet",
+      "source_paragraph": 171,
+      "current_paragraph": 169,
+      "name": "Ζουμερό φιλέτο κοτόπουλο / Juicy Chicken Fillet",
+      "description": "Συνοδεύεται με ρύζι ή πατάτες τηγανητές. /  Served with a choice of rice or French fries.",
+      "category": "Κυρίως πιάτα",
+      "source_section": "ΓΕΥΜΑΤΑ / MAIN DISHES",
+      "price_cents": 980,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 980
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "side",
+          "label": "Συνοδευτικό",
+          "required": true,
+          "options": [
+            {
+              "id": "rice",
+              "label": "Ρύζι"
+            },
+            {
+              "id": "fries",
+              "label": "Πατάτες τηγανητές"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-173-handmade-chicken-nuggets",
+      "source_paragraph": 173,
+      "current_paragraph": 171,
+      "name": "Χειροποίητες κοτομπουκιές / Handmade Chicken Nuggets",
+      "description": "Συνοδεύεται με πατάτες τηγανητές. / Served with French fries.",
+      "category": "Κυρίως πιάτα",
+      "source_section": "ΓΕΥΜΑΤΑ / MAIN DISHES",
+      "price_cents": 980,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 980
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-175-handmade-beef-patties",
+      "source_paragraph": 175,
+      "current_paragraph": 173,
+      "name": "Χειροποίητα μοσχαρίσια μπιφτέκια / Handmade Beef Patties",
+      "description": "Χειροποίητα μπιφτέκια από 100% μοσχαρίσιο κιμά. Συνοδεύεται με ρύζι ή πατάτες τηγανητές. / Homemade 100% beef patties, served with a choice of rice or French fries.",
+      "category": "Κυρίως πιάτα",
+      "source_section": "ΓΕΥΜΑΤΑ / MAIN DISHES",
+      "price_cents": 980,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 980
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "side",
+          "label": "Συνοδευτικό",
+          "required": true,
+          "options": [
+            {
+              "id": "rice",
+              "label": "Ρύζι"
+            },
+            {
+              "id": "fries",
+              "label": "Πατάτες τηγανητές"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-179-carbonara-al-pancetta",
+      "source_paragraph": 179,
+      "current_paragraph": 177,
+      "name": "Carbonara al Pancetta",
+      "description": "Spaghetti ή rigatoni με τραγανή πανσέτα, πλούσιους κρόκους αυγών, πεκορίνο Romano και φρεσκοτριμμένο μαύρο πιπέρι, εμπνευσμένα από την αυθεντική ιταλική καρμπονάρα. / Spaghetti or rigatoni with crispy pancetta, rich egg yolks, Pecorino Romano, and freshly ground black pepper, inspired by the authentic Italian Carbonara.",
+      "category": "Ζυμαρικά",
+      "source_section": "PASTA",
+      "price_cents": 900,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 900
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "pasta",
+          "label": "Ζυμαρικό",
+          "required": true,
+          "options": [
+            {
+              "id": "spaghetti",
+              "label": "Spaghetti"
+            },
+            {
+              "id": "rigatoni",
+              "label": "Rigatoni"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-180-linguini-pesto",
+      "source_paragraph": 180,
+      "current_paragraph": 178,
+      "name": "Linguini Pesto",
+      "description": "Linguini με αρωματικό pesto φρέσκου βασιλικού σκόρδο και παρμεζάνα. / Linguine with aromatic fresh basil pesto garlic and Parmesan.",
+      "category": "Ζυμαρικά",
+      "source_section": "PASTA",
+      "price_cents": 850,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 850
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-181-creamy-truffle-mushroom-pasta",
+      "source_paragraph": 181,
+      "current_paragraph": 179,
+      "name": "Creamy Truffle Mushroom Pasta",
+      "description": "Ζυμαρικά με πλούσια κρεμώδη σάλτσα μανιταριών, βελούδινη κρέμα παρμεζάνας και αρωματικό λάδι τρούφας. / Pasta with a rich, creamy mushroom sauce, velvety Parmesan cream and aromatic truffle oil.",
+      "category": "Ζυμαρικά",
+      "source_section": "PASTA",
+      "price_cents": 900,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 900
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-182-mias-chicken-pasta",
+      "source_paragraph": 182,
+      "current_paragraph": 180,
+      "name": "MIA’s Chicken Pasta",
+      "description": "Ζυμαρικά με ζουμερό φιλέτο κοτόπουλου, πολύχρωμες πιπεριές και μανιτάρια, σε βελούδινη κρέμα γάλακτος με σκόρδο και mix τυριών. / Pasta with juicy chicken fillet, colorful peppers, and mushrooms in a velvety garlic cream sauce with a blend of cheeses.",
+      "category": "Ζυμαρικά",
+      "source_section": "PASTA",
+      "price_cents": 1100,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 1100
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-183-penne-pomodoro",
+      "source_paragraph": 183,
+      "current_paragraph": 181,
+      "name": "Penne Pomodoro",
+      "description": "Πένες με πλούσια σάλτσα ντομάτας, φρέσκο βασιλικό και τριμμένη παρμεζάνα. Αρωματικές, γεμάτες γεύση και με αυθεντική ιταλική διάθεση. / Penne with a rich tomato sauce, fresh basil, and grated Parmesan. Aromatic, full of flavor and infused with authentic Italian flair.",
+      "category": "Ζυμαρικά",
+      "source_section": "PASTA",
+      "price_cents": 900,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 900
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-185-greek-meatballs-with-potatoes",
+      "source_paragraph": 185,
+      "current_paragraph": 183,
+      "name": "Κεφτεδάκια με πατάτες / Greek Meatballs with Potatoes",
+      "description": "Αφράτα, ζουμερά κεφτεδάκια, αρωματισμένα με μυρωδικά, συνοδευόμενα από λαχταριστές, χρυσαφένιες πατάτες, μαγειρεμένα με σπιτική φροντίδα και παραδοσιακή ελληνική γεύση. / Tender, juicy meatballs seasoned with aromatic herbs, served with golden, delicious potatoes, prepared with homemade care and traditional Greek flavors.",
+      "category": "Παιδικά γεύματα",
+      "source_section": "ΠΑΙΔΙΚΑ ΓΕΥΜΑΤΑ / KIDS MENU",
+      "price_cents": 900,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 900
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-187-chicken-nuggets-with-french-fries",
+      "source_paragraph": 187,
+      "current_paragraph": 185,
+      "name": "Κοτομπουκιές με πατατες / Chicken Nuggets with French Fries",
+      "description": "Τραγανές, χρυσαφένιες κοτομπουκιές, συνοδευόμενες από λαχταριστές πατάτες, ένας αγαπημένος συνδυασμός για μικρούς και μεγάλους! / Crispy, golden chicken nuggets served with delicious French fries — a favorite for kids and adults alike!",
+      "category": "Παιδικά γεύματα",
+      "source_section": "ΠΑΙΔΙΚΑ ΓΕΥΜΑΤΑ / KIDS MENU",
+      "price_cents": 900,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 900
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-189-pasta-with-tomato-sauce",
+      "source_paragraph": 189,
+      "current_paragraph": 187,
+      "name": "Μακαρόνια με Κόκκινη Σάλτσα / Pasta with Tomato Sauce",
+      "description": "Λαχταριστά μακαρόνια με πλούσια σάλτσα φρέσκιας ντομάτας, αρωματισμένη με μυρωδικά, για μια απλή και απολαυστική γεύση που θυμίζει σπιτικό φαγητό. / Delicious pasta tossed in a rich tomato sauce, flavored with aromatic herbs for a simple, comforting taste of homemade goodness.",
+      "category": "Παιδικά γεύματα",
+      "source_section": "ΠΑΙΔΙΚΑ ΓΕΥΜΑΤΑ / KIDS MENU",
+      "price_cents": 900,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 900
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-193-handmade-orange-pie",
+      "source_paragraph": 193,
+      "current_paragraph": 191,
+      "name": "Χειροποίητη πορτοκαλόπιτα / Handmade Orange Pie",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 420,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-194-vegan-handmade-vegan-samali",
+      "source_paragraph": 194,
+      "current_paragraph": 192,
+      "name": "Χειροποίητο σάμαλι (Vegan) / Handmade Vegan Samali",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 420,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-195-handmade-chocolate-vanilla-cake",
+      "source_paragraph": 195,
+      "current_paragraph": 193,
+      "name": "Χειροποίητο κέικ σοκολάτα βανίλια / Handmade Chocolate & Vanilla Cake",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 340,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 340
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-196-handmade-rice-pudding",
+      "source_paragraph": 196,
+      "current_paragraph": 194,
+      "name": "Χειροποίητο ρυζόγαλο / Handmade Rice Pudding",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 350,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 350
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-197-handmade-vanilla-cream",
+      "source_paragraph": 197,
+      "current_paragraph": 195,
+      "name": "Χειροποίητη κρέμα βανίλιας / Handmade Vanilla Cream",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 350,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 350
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-198-handmade-chocolate-pudding",
+      "source_paragraph": 198,
+      "current_paragraph": 196,
+      "name": "Χειροποίητη πουτίγκα σοκολάτας / Handmade Chocolate Pudding",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 350,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 350
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-199-handmade-mosaic-cake",
+      "source_paragraph": 199,
+      "current_paragraph": 197,
+      "name": "Χειροποίητο μωσαϊκό / Handmade Mosaic Cake",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 420,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-200-cake-muffin-handmade-cake-muffin",
+      "source_paragraph": 200,
+      "current_paragraph": 198,
+      "name": "Χειροποίητο Φρούτα του Δάσους Cake Muffin / Handmade Cake Muffin",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 290,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 290
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-201-vanilla-cake-muffin-handmade-vanilla-cake-muffin",
+      "source_paragraph": 201,
+      "current_paragraph": 199,
+      "name": "Χειροποίητο Vanilla Cake Muffin / Handmade Vanilla Cake Muffin",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 290,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 290
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-202-double-chocolate-muffin-handmade-double-chocolate-muffin",
+      "source_paragraph": 202,
+      "current_paragraph": 200,
+      "name": "Χειροποίητο Double Chocolate Muffin / Handmade Double Chocolate Muffin",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 290,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 290
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-203-xl-cookie-house-soft-white",
+      "source_paragraph": 203,
+      "current_paragraph": 201,
+      "name": "XL Cookie House Soft White",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 320,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 320
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-204-xl-cookie-house-soft-black",
+      "source_paragraph": 204,
+      "current_paragraph": 202,
+      "name": "XL Cookie House Soft Black",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 340,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 340
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-205-xl-cookie-house-soft-salted-caramel",
+      "source_paragraph": 205,
+      "current_paragraph": 203,
+      "name": "XL Cookie House Soft Salted Caramel",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 340,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 340
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-206-xl-cookie-house-soft-oreo",
+      "source_paragraph": 206,
+      "current_paragraph": 204,
+      "name": "XL Cookie House Soft OREO",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 340,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 340
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-207-cinnamon-roll",
+      "source_paragraph": 207,
+      "current_paragraph": 205,
+      "name": "Ρολό κανέλας / Cinnamon Roll",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 420,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 420
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-208-ice-cream-scoop",
+      "source_paragraph": 208,
+      "current_paragraph": 206,
+      "name": "Μπάλα παγωτού / Ice Cream Scoop",
+      "description": "",
+      "category": "Χειροποίητα γλυκά",
+      "source_section": "HANDMADE DESSERTS",
+      "price_cents": 250,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 250
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-211-pancake-bueno",
+      "source_paragraph": 211,
+      "current_paragraph": 209,
+      "name": "Pancake Bueno",
+      "description": "Πραλίνα φουντουκιού, πραλίνα Bueno, φουντούκια, bueno./ Hazelnut praline, Bueno praline, hazelnuts, Bueno.",
+      "category": "Γλυκά pancakes",
+      "source_section": "SWEET PANCAKES",
+      "price_cents": 820,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 820
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-213-pancake-lila",
+      "source_paragraph": 213,
+      "current_paragraph": 211,
+      "name": "Pancake Lila",
+      "description": "Πραλίνα φουντουκιού, πραλίνα φράουλα, φράουλες, OREO, Lila pause. / Hazelnut praline, strawberry praline, strawberries, OREO, Lila Pause",
+      "category": "Γλυκά pancakes",
+      "source_section": "SWEET PANCAKES",
+      "price_cents": 820,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 820
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-215-pancake-banoffee",
+      "source_paragraph": 215,
+      "current_paragraph": 213,
+      "name": "Pancake Banoffee",
+      "description": "Κρέμα βανίλιας, μπανάνες, τριμμένο μπισκότο, καραμέλα βουτύρου, σαγόνες σοκολάτας. / Vanilla cream, bananas, crushed biscuits, butterscotch caramel, chocolate flakes.",
+      "category": "Γλυκά pancakes",
+      "source_section": "SWEET PANCAKES",
+      "price_cents": 820,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 820
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-217-choco-biscuit",
+      "source_paragraph": 217,
+      "current_paragraph": 215,
+      "name": "Choco - Biscuit",
+      "description": "Πραλίνα φουντουκιού, τριμμένο μπισκότο. / Hazelnut praline, crushed biscuits.",
+      "category": "Γλυκά pancakes",
+      "source_section": "SWEET PANCAKES",
+      "price_cents": 650,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 650
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-220-waffle-black-or-white",
+      "source_paragraph": 220,
+      "current_paragraph": 218,
+      "name": "Waffle Black or White",
+      "description": "Πραλίνα φουντουκιού ή λευκή πραλίνα, καραμέλα βουτύρου, κροκάν φυστίκι, σιρόπι σοκολάτας. / Hazelnut praline or white chocolate praline, butter caramel, pistachio croquant, chocolate syrup.",
+      "category": "Γλυκές βάφλες",
+      "source_section": "SWEET WAFFLES",
+      "price_cents": 820,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 820
+        }
+      ],
+      "option_groups": [
+        {
+          "id": "praline",
+          "label": "Πραλίνα",
+          "required": true,
+          "options": [
+            {
+              "id": "hazelnut",
+              "label": "Πραλίνα φουντουκιού"
+            },
+            {
+              "id": "white",
+              "label": "Λευκή πραλίνα"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mia-222-waffle-biscotti",
+      "source_paragraph": 222,
+      "current_paragraph": 220,
+      "name": "Waffle Biscotti",
+      "description": "Πραλίνα φουντουκιού, τριμμένο μπισκότο, αμύγδαλα, μπανάνες. / Hazelnut praline, crushed biscuits, almonds, bananas.",
+      "category": "Γλυκές βάφλες",
+      "source_section": "SWEET WAFFLES",
+      "price_cents": 820,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 820
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-224-waffle-fraulita",
+      "source_paragraph": 224,
+      "current_paragraph": 222,
+      "name": "Waffle Fraulita",
+      "description": "Πραλίνα φουντουκιού, πραλίνα φράουλα, σταγόνες σοκολάτας. / Hazelnut praline, strawberry praline, chocolate chips.",
+      "category": "Γλυκές βάφλες",
+      "source_section": "SWEET WAFFLES",
+      "price_cents": 820,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 820
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-231-hazelnut-praline-croissant",
+      "source_paragraph": 231,
+      "current_paragraph": 229,
+      "name": "Κρουασάν πραλίνα φουντουκιού / Hazelnut Praline Croissant",
+      "description": "",
+      "category": "Κρουασάν",
+      "source_section": "CROISSANTS",
+      "price_cents": 290,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 290
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "mia-232-apple-cinnamon-croissant",
+      "source_paragraph": 232,
+      "current_paragraph": 230,
+      "name": "Κρουασάν μήλο & κανέλα / Apple & Cinnamon Croissant",
+      "description": "",
+      "category": "Κρουασάν",
+      "source_section": "CROISSANTS",
+      "price_cents": 290,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 290
+        }
+      ],
+      "option_groups": []
+    },
+    {
+      "id": "croissant",
+      "source_paragraph": 233,
+      "current_paragraph": 231,
+      "name": "Κρουασάν βουτύρου / Butter Croissant",
+      "description": "",
+      "category": "Κρουασάν",
+      "source_section": "CROISSANTS",
+      "price_cents": 240,
+      "available": true,
+      "variants": [
+        {
+          "id": "standard",
+          "label": "Κανονικό",
+          "price_cents": 240
+        }
+      ],
+      "option_groups": []
+    }
+  ]
+}
